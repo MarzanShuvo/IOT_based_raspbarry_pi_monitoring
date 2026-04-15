@@ -518,8 +518,6 @@ It is a solid MVP architecture and can be extended later with:
 
 ## Result
 
-## System Architecture Diagram
-
 <p align="center">
   <img src="https://github.com/MarzanShuvo/IOT_based_raspbarry_pi_monitoring/blob/main/image/IOT.png" width="700"/>
 </p>
