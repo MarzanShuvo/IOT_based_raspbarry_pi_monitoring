@@ -521,6 +521,6 @@ It is a solid MVP architecture and can be extended later with:
 ## System Architecture Diagram
 
 <p align="center">
-  <img src="image/system_diagram.png" width="700"/>
+  <img src="https://github.com/MarzanShuvo/IOT_based_raspbarry_pi_monitoring/blob/main/image/IOT.png" width="700"/>
 </p>
 
