@@ -1,0 +1,4 @@
+paho-mqtt
+psycopg[binary]
+redis
+python-dotenv

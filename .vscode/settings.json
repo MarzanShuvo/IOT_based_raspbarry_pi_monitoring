@@ -1,0 +1,29 @@
+{
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/marzan/ros_ws/install/forklift_vslam/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_simulation/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_sim_interfaces/local/lib/python3.10/dist-packages",
+        "/home/marzan/ros_ws/install/forklift_planner/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_navigation/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_executor/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_description/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages",
+        "/home/marzan/robosuite",
+        ""
+    ],
+    "python.analysis.extraPaths": [
+        "/home/marzan/ros_ws/install/forklift_vslam/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_simulation/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_sim_interfaces/local/lib/python3.10/dist-packages",
+        "/home/marzan/ros_ws/install/forklift_planner/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_navigation/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_executor/lib/python3.10/site-packages",
+        "/home/marzan/ros_ws/install/forklift_description/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages",
+        "/home/marzan/robosuite",
+        ""
+    ]
+}
